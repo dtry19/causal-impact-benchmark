@@ -1,0 +1,15 @@
+{
+  "experimental_rows": 445,
+  "observational_rows": 2675,
+  "experimental_difference": 1794.3423818501024,
+  "naive_observational": -15204.777421490988,
+  "dr_att": -24540.859174959787,
+  "control_effective_sample_size": 9.24594248615845,
+  "propensity_clip_fraction": 0.7405607476635514,
+  "treated_outside_control_empirical_range": 0.0,
+  "max_abs_smd_before": 1.8423346660231166,
+  "max_abs_smd_after": 0.7846874769709082,
+  "pretreatment_placebo": -36724.63845782568,
+  "placebo_lower95": -83011.71329591848,
+  "placebo_upper95": 9562.436380267129
+}
